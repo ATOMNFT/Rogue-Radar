@@ -16,7 +16,7 @@
 | v1.0.1 | Stable | Adds display/LED dimming controls, scan defaults, rotation toggle, audio feedback, and improved Flock detection |
 | v1.0.0 | Stable | Initial public release of the Rogue Radar Firmware |
 
-> **Latest Release:** `v1.0.5` — Rogue Radar Firmware
+> **Latest Release:** `v1.0.5` — Rogue Radar Firmware **** 123
 ---
 
 ## Overview
